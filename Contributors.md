@@ -1,12 +1,10 @@
 Here will be a list of everyone contributing to the podcast with their technical ability, hosting, etc.
 
 ## [DiscoDave86](http://reddit.com/user/discodave86)
-
 Interests/Comfortable topics : Virtualisation (predominantly VMWare based), Cloud, Storage, Managed Services, Consultancy, Office/Company politics, general views on IT as a department/career choice.
 Availability: I'm UK based, and can usually spare some evenings during the week and a day over the weekend.
 
 ## [ChrisCowley](http://reddit.com/user/ChrisCowley)
-
 - - I would definitely be coming from a FLOSS point-of-view
 - - I do use Windows when it is the right tool (AD)
 - - I am a DevOps fan
@@ -19,7 +17,6 @@ kids) and I would be quite happy putting that to use to produce the
 final article.
 
 ## [goozbach](http://reddit.com/user/goozbach)
-
 hosting would be fun
 I've been doing infrastructure consulting and linux training
 lot of time in the config management space
@@ -33,7 +30,6 @@ sysadmin for 15-or so
 ## [sesstreets](http://reddit.com/user/sesstreets)
 
 ## [Cat5InTheCradle](http://reddit.com/user/cat5inthecradle)
-
 Works for MSP with IaaS and private cloud.
 Works from home and manages three overseas remote techs.
 Primary focus on monitoring, patch management, & proactive maintenance
@@ -46,3 +42,6 @@ Additionally I have about 4 years of experience editing audio, so if you need an
 
 ## [jonconley](http://www.reddit.com/user/jonconley)
  The details about Jonathon are he is balding and he claims every cigarette will be his last. His computer password is "password." Windows Admin moving to focus on VMware/Cisco UCS. Transitioning from admin at a specialty clinic environment to on-site field engineer at a VAR.
+
+## [prothon](http://www.reddit.com/user/Prothon)
+I'd love to help produce and would love to co-host with you. I specialize in Linux, High Availability virtualization clusters, rails development, and scalable infrastructure.
