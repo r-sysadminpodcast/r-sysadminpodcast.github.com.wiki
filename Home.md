@@ -1,3 +1,4 @@
 Welcome to the r-sysadminpodcast.github.com wiki!
 
-[[Show Ideas|show-ideas]]
+* [[Contributors|Contributors]]
+* [[Show Ideas|show-ideas]]
