@@ -32,9 +32,10 @@ sysadmin for 15-or so
 
 ## [sesstreets](http://reddit.com/user/sesstreets)
 
-## [Cat5InTheCradle(http://reddit.com/user/cat5inthecradle)
+## [Cat5InTheCradle](http://reddit.com/user/cat5inthecradle)
 
 Works for MSP with IaaS and private cloud.
 Works from home and manages three overseas remote techs.
 Primary focus on monitoring, patch management, & proactive maintenance
 Past experience with support, project management, client onboarding.
+Interested in work/life, soft-skills, and company culture.
