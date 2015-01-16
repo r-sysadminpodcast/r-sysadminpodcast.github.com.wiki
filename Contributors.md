@@ -46,5 +46,9 @@ Additionally I have about 4 years of experience editing audio, so if you need an
 ## [prothon](http://www.reddit.com/user/Prothon)
 I'd love to help produce and would love to co-host with you. I specialize in Linux, High Availability virtualization clusters, rails development, and scalable infrastructure.
 
-## [garyalexza](http://www.reddit.com/user/garyalexza)Mainly Linux admin here and willing to add that experience.
+## [garyalexza](http://www.reddit.com/user/garyalexza)
+Mainly Linux admin here and willing to add that experience.
+
+## [CoilDomain](http://reddit.com/user/CoilDomain)
+I can help with anything virtualization relayed.
 
