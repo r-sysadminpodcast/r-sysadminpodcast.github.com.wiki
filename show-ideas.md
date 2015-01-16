@@ -10,3 +10,5 @@
 # Show Format/Segments
 * Top 5-10 Topics from subreddit, since the last episode
 * Two admins discussing merits of opposite sides of a hotly debated topic
+* In-depth talk of frequent topics, especially those from the sidebar and/or wiki
+* Tool/Trick of the podcast each episode (per [switchbladecross](http://www.reddit.com/r/sysadmin/comments/2gsqpk/rsysadmin_podcast/ckmd1oi))
