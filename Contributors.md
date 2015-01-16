@@ -28,6 +28,7 @@ ten to 12 years off and on
 sysadmin for 15-or so
 
 ## [sesstreets](http://reddit.com/user/sesstreets)
+Yes please im game. I work as a sysadmin in k5 in the countries largest education system.
 
 ## [Cat5InTheCradle](http://reddit.com/user/cat5inthecradle)
 Works for MSP with IaaS and private cloud.
@@ -51,4 +52,16 @@ Mainly Linux admin here and willing to add that experience.
 
 ## [CoilDomain](http://reddit.com/user/CoilDomain)
 I can help with anything virtualization relayed.
+
+## [TheFugginLegend](http://reddit.com/user/TheFugginLegend)
+I'm down as well. I'd even be willing to host.
+
+## [Make_it_so_Number_1](http://www.reddit.com/user/Make_it_so_Number_1)
+Interested and willing to participate.
+
+## [SwimBikeRunRun](http://www.reddit.com/user/swimbikerunrun)
+Interested in listening / joining the discussion / co-hosting
+
+## [MisterLogic](http://www.reddit.com/user/MisterLogic)
+Sounds like fun. I might not be able to fully participate but I could make a occasional appearance. Maybe share a horror story or two.
 
