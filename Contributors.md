@@ -1,18 +1,17 @@
 Here will be a list of everyone contributing to the podcast with their technical ability, hosting, etc.
 
 ## [Cat5InTheCradle](http://reddit.com/user/cat5inthecradle)
-Works for MSP with IaaS and private cloud.
-Works from home and manages three overseas remote techs.
-Primary focus on monitoring, patch management, & proactive maintenance
-Past experience with support, project management, client onboarding.
-Interested in work/life, soft-skills, and company culture.
+* Works for MSP with IaaS and private cloud.
+* Works from home and manages three overseas remote techs.
+* Primary focus on monitoring, patch management, & proactive maintenance
+* Past experience with support, project management, client onboarding.
+* Interested in work/life, soft-skills, and company culture.
 
 ## [ChrisCowley](http://reddit.com/user/ChrisCowley)
 * I would definitely be coming from a FLOSS point-of-view
 * I do use Windows when it is the right tool (AD)
 * I am a DevOps fan
 * I like to measure all the things
-For a bonus:
 * I am a "retired" sound engineer (ok I swapped hobby and job when I had
 kids) and I would be quite happy putting that to use to produce the
 final article.
@@ -25,10 +24,10 @@ final article.
 * Availability: I'm UK based, and can usually spare some evenings during the week and a day over the weekend.
 
 ## [garyalexza](http://www.reddit.com/user/garyalexza)
-Mainly Linux admin here and willing to add that experience.
+* Mainly Linux admin here and willing to add that experience.
 
 ## [goozbach](http://reddit.com/user/goozbach)
-*hosting would be fun
+* hosting would be fun
 * I've been doing infrastructure consulting and linux training
 * lot of time in the config management space
 * Linux training for linux foundation, redhat, IBM, and others both online and in person
