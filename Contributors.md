@@ -43,3 +43,6 @@ Interested in work/life, soft-skills, and company culture.
 ## [6anon](http://www.reddit.com/user/6anon)
 Don't want to be a designated host, but wouldn't mind talking on it occasionally.
 Additionally I have about 4 years of experience editing audio, so if you need any backend help with noise reduction or track eq, feel free to let me know. I'd be more than happy to assist as a sound guy.
+
+## [jonconley](http://www.reddit.com/user/jonconley)
+ The details about Jonathon are he is balding and he claims every cigarette will be his last. His computer password is "password." Windows Admin moving to focus on VMware/Cisco UCS. Transitioning from admin at a specialty clinic environment to on-site field engineer at a VAR.
