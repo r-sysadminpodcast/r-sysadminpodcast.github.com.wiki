@@ -29,3 +29,5 @@ and I've written config management books covering ansible, puppet, saltstack, ch
 s/books/courses
 ten to 12 years off and on
 sysadmin for 15-or so
+
+## [sesstreets](http://reddit.com/user/sesstreets)
