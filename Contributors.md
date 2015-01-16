@@ -17,3 +17,15 @@ For a bonus:
 I am a "retired" sound engineer (ok I swapped hobby and job when I had
 kids) and I would be quite happy putting that to use to produce the
 final article.
+
+## [goozbach](http://reddit.com/user/goozbach)
+
+hosting would be fun
+I've been doing infrastructure consulting and linux training
+lot of time in the config management space
+Linux training for linux foundation, redhat, IBM, and others
+both online and in person
+and I've written config management books covering ansible, puppet, saltstack, chef, cfengine
+s/books/courses
+ten to 12 years off and on
+sysadmin for 15-or so
