@@ -12,3 +12,4 @@
 * Two admins discussing merits of opposite sides of a hotly debated topic
 * In-depth talk of frequent topics, especially those from the sidebar and/or wiki
 * Tool/Trick of the podcast each episode (per [switchbladecross](http://www.reddit.com/r/sysadmin/comments/2gsqpk/rsysadmin_podcast/ckmd1oi))
+* A 3 person panel could work. A primary host, a co-host or a few that cycle out each episode, and the third could be a member of /r/sysadmin[1] maybe the top commenter or OP of one of the threads that will be discussed. (per [switchbladecross](http://www.reddit.com/r/sysadmin/comments/2gsqpk/rsysadmin_podcast/ckmd1oi))
