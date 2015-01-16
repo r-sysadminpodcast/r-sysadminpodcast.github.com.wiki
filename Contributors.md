@@ -39,3 +39,7 @@ Works from home and manages three overseas remote techs.
 Primary focus on monitoring, patch management, & proactive maintenance
 Past experience with support, project management, client onboarding.
 Interested in work/life, soft-skills, and company culture.
+
+## [6anon](http://www.reddit.com/user/6anon)
+Don't want to be a designated host, but wouldn't mind talking on it occasionally.
+Additionally I have about 4 years of experience editing audio, so if you need any backend help with noise reduction or track eq, feel free to let me know. I'd be more than happy to assist as a sound guy.
