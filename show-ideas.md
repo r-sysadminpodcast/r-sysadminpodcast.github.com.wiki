@@ -6,6 +6,7 @@
 * If hackers stole your admin credentials, would you know about it?
 * Getting from helpdesk to sysadmin - how to improve
 * "The Coat Rule" and other productivity techniques
+* Industry deep dives (Like an in-depth conversation about the uniqueness of being a sysadmin for k12, software dev, healthcare, gaming, gov, etc.)
 
 # Show Format/Segments
 * Top 5-10 Topics from subreddit, since the last episode
